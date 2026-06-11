@@ -6,9 +6,9 @@ import time
 # КОНФИГУРАЦИЯ
 # ============================================================
 
-YANDEX_TOKEN = "y0__wgBEIr8iZcHGMXEQyCCooHzFw1n1MoOSkqP5N10sWRawWU5g1E4"
+YANDEX_TOKEN = "Your token"
 
-BASE_URL = "https://cloud-api.yandex.net/v1/disk/resources"
+BASE_URL = "Your token"
 
 HEADERS = {
     "Authorization": f"OAuth {YANDEX_TOKEN}",
