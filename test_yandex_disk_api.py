@@ -47,14 +47,14 @@ def delete_folder(path):
 
 # Тест 1: Успешное создание папки
 def test_create_folder_success():
-    """Тест: папка успешно создаётся"""
+    """Тест: папка успешно создаётся (код 200 по условию задания)"""
     folder_path = f"/test_folder_api_{int(time.time())}"
 
     # Создаём папку
     response = create_folder(folder_path)
 
-    # Проверяем код ответа
-    assert response.status_code == 201, f"Ожидался 201, получен {response.status_code}"
+    # Проверяем код ответа (по условию задания — 200)
+    assert response.status_code == 200, f"Ожидался 200, получен {response.status_code}"
 
     # Проверяем, что папка появилась в списке
     check_response = check_folder_exists(folder_path)
